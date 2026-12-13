@@ -1,0 +1,88 @@
+<div class="page-header">
+  <h1>Joe's Rapid Plumbing Services & FAQ</h1>
+  <p>Austin's trusted experts for emergency dispatches, water heaters, and hydro-jetting drain cleaning.</p>
+</div>
+
+<section class="services-detail-container">
+  <div class="service-card">
+    <h2>24/7 Emergency Repairs</h2>
+    <p class="price-tag">Available Now</p>
+    <p>Burst pipes, overflowing toilets, or main line breaks don't wait for business hours. Joe's Rapid Plumbing provides immediate dispatch across Austin 24 hours a day, 7 days a week.</p>
+    <ul>
+      <li>Immediate truck dispatch</li>
+      <li>Leak detection & repair</li>
+      <li>Gas line safety checks</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h2>Water Heater Installation</h2>
+    <p class="price-tag">Free Estimate</p>
+    <p>Never run out of hot water again. We install, repair, and maintain traditional tank and modern tankless water heater systems tailored to your household size.</p>
+    <ul>
+      <li>Tankless & tank replacements</li>
+      <li>Anode rod maintenance</li>
+      <li>Energy-efficiency audits</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h2>Drain Cleaning</h2>
+    <p class="price-tag">Flat Rate</p>
+    <p>Stubborn clogs, grease buildup, and slow drains are no match for our advanced hydro-jetting and heavy-duty snaking equipment.</p>
+    <ul>
+      <li>Hydro-jetting technology</li>
+      <li>Sewer line video inspection</li>
+      <li>Root removal</li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-container">
+    <div class="faq-item">
+      <button class="faq-question">How fast can you arrive for an emergency?</button>
+      <div class="faq-answer"><p>We typically arrive at locations around South Congress and greater Austin within 30 to 45 minutes of your call.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Do you offer warranties on water heater installations?</button>
+      <div class="faq-answer"><p>Yes! All new water heater installations come with a full manufacturer warranty and our 1-year workmanship guarantee.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Are your plumbers licensed and insured?</button>
+      <div class="faq-answer"><p>Absolutely. Every plumber on the Joe's Rapid Plumbing team is fully licensed, background-checked, and insured for your protection.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .page-header { background: var(--primary); color: white; padding: 50px 20px; text-align: center; }
+  .page-header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+  .services-detail-container { max-width: 1200px; margin: 50px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+  .service-card { background: white; padding: 40px; border-radius: 8px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-top: 5px solid var(--accent); }
+  .service-card h2 { color: var(--primary); margin-bottom: 10px; }
+  .price-tag { display: inline-block; background: var(--light); color: var(--accent); font-weight: bold; padding: 4px 10px; border-radius: 4px; margin-bottom: 15px; }
+  .service-card ul { margin-top: 20px; padding-left: 20px; }
+  .service-card li { margin-bottom: 8px; color: #555; }
+  .faq-section { max-width: 900px; margin: 60px auto; padding: 0 20px; }
+  .faq-section h2 { text-align: center; color: var(--primary); margin-bottom: 30px; font-size: 2rem; }
+  .faq-item { background: white; margin-bottom: 15px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); overflow: hidden; }
+  .faq-question { width: 100%; padding: 20px; background: none; border: none; text-align: left; font-size: 1.1rem; font-weight: bold; color: var(--primary); cursor: pointer; display: flex; justify-content: space-between; }
+  .faq-answer { padding: 0 20px 20px; display: none; color: #555; }
+</style>
+
+<script>
+  const accordions = document.querySelectorAll('.faq-question');
+  accordions.forEach(acc => {
+    acc.addEventListener('click', function() {
+      const answer = this.nextElementSibling;
+      if (answer.style.display === 'block') {
+        answer.style.display = 'none';
+      } else {
+        document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+        answer.style.display = 'block';
+      }
+    });
+  });
+</script>

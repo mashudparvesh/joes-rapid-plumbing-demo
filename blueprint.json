@@ -1,0 +1,31 @@
+{
+  "industry": "Plumber",
+  "tagline": "Fast, reliable plumbing and emergency repairs in Austin.",
+  "primary_color": "#0284c7",
+  "accent_color": "#0ea5e9",
+  "niche_features": [
+    "24/7 Emergency Call Bar",
+    "Instant Service Quote Calculator",
+    "Water Heater Replacement Planner"
+  ],
+  "services": [
+    {
+      "title": "24/7 Emergency Repairs",
+      "price": "Free Estimate",
+      "category": "Emergency",
+      "description": "Rapid response for burst pipes, major leaks, and plumbing emergencies any time of day or night."
+    },
+    {
+      "title": "Water Heater Installation",
+      "price": "Free Estimate",
+      "category": "Installations",
+      "description": "Professional installation and repair of traditional tank and modern tankless water heater systems."
+    },
+    {
+      "title": "Drain Cleaning",
+      "price": "$99+",
+      "category": "Maintenance",
+      "description": "Advanced hydro-jetting and snaking to clear stubborn clogs and restore smooth drainage."
+    }
+  ]
+}

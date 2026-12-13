@@ -1,0 +1,108 @@
+<div class="emergency-bar">
+  <div class="emergency-content">
+    <span>🚨 Emergency Plumbing Breakdown? We Dispatch 24/7 in Austin!</span>
+    <a href="tel:+15125550192" class="emergency-btn">Call +1 512-555-0192 Now</a>
+  </div>
+</div>
+
+<header class="hero-section">
+  <div class="hero-container">
+    <div class="hero-text">
+      <span class="badge">★ 4.8 Rating in South Congress</span>
+      <h1>Fast, Reliable 24/7 Emergency Plumbing in Austin</h1>
+      <p>Joe's Rapid Plumbing provides lightning-fast repairs, expert water heater installations, and comprehensive drain clearing right to your door at 1420 South Congress Ave.</p>
+      <div class="hero-buttons">
+        <a href="#quote" class="btn-primary">Get Instant Quote</a>
+        <a href="tel:+15125550192" class="btn-secondary">Emergency Line</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Instant Plumbing Estimate</h3>
+      <form id="instant-quote-form">
+        <label>Select Service:</label>
+        <select id="q-service">
+          <option value="150">Emergency Repair ($150 base)</option>
+          <option value="300">Water Heater Install ($300 base)</option>
+          <option value="99">Drain Cleaning ($99 flat)</option>
+        </select>
+        <label>Urgency Level:</label>
+        <select id="q-urgency">
+          <option value="1">Normal Business Hours</option>
+          <option value="1.5">Night / Weekend (+50%)</option>
+          <option value="2">Immediate Emergency (2x)</option>
+        </select>
+        <div class="quote-output">
+          <span>Estimated Cost:</span>
+          <strong id="quote-price">$150</strong>
+        </div>
+        <button type="button" onclick="scrollToBooking()" class="btn-primary full-width">Book This Rate</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<section class="services-preview">
+  <h2>Our Core Plumbing Services</h2>
+  <div class="services-grid">
+    <div class="service-box">
+      <h3>24/7 Emergency Repairs</h3>
+      <span class="tag">Available Now</span>
+      <p>Rapid response plumbing repairs for bursts, leaks, and urgent household plumbing disasters.</p>
+    </div>
+    <div class="service-box">
+      <h3>Water Heater Installation</h3>
+      <span class="tag">Free Estimate</span>
+      <p>Professional installation and repair of traditional and tankless water heater systems.</p>
+    </div>
+    <div class="service-box">
+      <h3>Drain Cleaning</h3>
+      <span class="tag">Flat Rate</span>
+      <p>Advanced hydro-jetting and snaking services to clear stubborn clogs and restore flow.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .emergency-bar { background: var(--accent); color: white; padding: 10px 20px; text-align: center; position: sticky; top: 0; z-index: 1000; font-weight: bold; }
+  .emergency-content { max-width: 1200px; margin: 0 auto; display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .emergency-btn { background: white; color: var(--accent); padding: 5px 15px; border-radius: 4px; text-decoration: none; }
+  .hero-section { background: var(--primary); color: white; padding: 60px 20px; }
+  .hero-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap; }
+  .hero-text { flex: 1; min-width: 300px; }
+  .hero-text h1 { font-size: 2.8rem; margin: 15px 0; }
+  .badge { background: rgba(255,255,255,0.2); padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; }
+  .hero-buttons { display: flex; gap: 15px; margin-top: 25px; }
+  .btn-primary { background: var(--accent); color: white; padding: 12px 25px; border-radius: 6px; text-decoration: none; border: none; font-weight: bold; cursor: pointer; display: inline-block; }
+  .btn-secondary { background: transparent; color: white; padding: 12px 25px; border-radius: 6px; text-decoration: none; border: 2px solid white; font-weight: bold; display: inline-block; }
+  .hero-card { background: white; color: var(--dark); padding: 30px; border-radius: 8px; width: 350px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+  .hero-card label { display: block; margin: 15px 0 5px; font-weight: bold; font-size: 0.9rem; }
+  .hero-card select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+  .quote-output { display: flex; justify-content: space-between; align-items: center; margin: 20px 0; font-size: 1.2rem; }
+  .quote-output strong { color: var(--primary); font-size: 1.8rem; }
+  .full-width { width: 100%; text-align: center; }
+  .services-preview { max-width: 1200px; margin: 60px auto; padding: 0 20px; text-align: center; }
+  .services-preview h2 { font-size: 2.2rem; color: var(--primary); margin-bottom: 40px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+  .service-box { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: left; border-top: 4px solid var(--primary); }
+  .service-box .tag { display: inline-block; background: var(--light); color: var(--primary); padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; margin-bottom: 15px; }
+</style>
+
+<script>
+  const serviceSelect = document.getElementById('q-service');
+  const urgencySelect = document.getElementById('q-urgency');
+  const quotePrice = document.getElementById('quote-price');
+
+  function updateQuote() {
+    const base = parseFloat(serviceSelect.value);
+    const mult = parseFloat(urgencySelect.value);
+    const total = Math.round(base * mult);
+    quotePrice.textContent = '$' + total;
+  }
+
+  serviceSelect.addEventListener('change', updateQuote);
+  urgencySelect.addEventListener('change', updateQuote);
+
+  function scrollToBooking() {
+    window.location.href = 'contact-booking';
+  }
+</script>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Joe's Rapid Plumbing | Fast, reliable plumbing and emergency repairs in Austin.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!-- 24/7 Emergency Call Bar -->
+    <div class="emergency-bar">
+        <div class="container">
+            <p>🚨 <strong>24/7 Emergency Dispatch:</strong> Need immediate assistance? Call us right away at <a href="tel:+15125550192" id="top-phone">+1 512-555-0192</a></p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🚰</span>
+                <span id="biz-name">Joe's Rapid Plumbing</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#calculator">Instant Quote</a>
+                <a href="#planner">Water Heater Planner</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact" class="btn-nav">Book Emergency</a>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge">⭐ 4.8 Rating in Austin, TX</div>
+            <h1 id="hero-tagline">Fast, reliable plumbing and emergency repairs in Austin.</h1>
+            <p id="biz-address">📍 1420 South Congress Ave, Austin, TX 78704</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Request Service Now</a>
+                <a href="tel:+15125550192" class="btn btn-secondary" id="hero-phone-btn">📞 Call +1 512-555-0192</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instant Service Quote Calculator -->
+    <section id="calculator" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Instant Service Quote Calculator</h2>
+                <p>Select your plumbing needs to get an estimated price instantly.</p>
+            </div>
+            <div class="calculator-box">
+                <div class="calc-options">
+                    <label class="calc-option">
+                        <input type="checkbox" name="service-type" value="120" data-name="Leak Repair">
+                        <span>Standard Leak Repair <em>(~$120)</em></span>
+                    </label>
+                    <label class="calc-option">
+                        <input type="checkbox" name="service-type" value="99" data-name="Drain Cleaning">
+                        <span>Drain Cleaning & Snaking <em>(~$99)</em></span>
+                    </label>
+                    <label class="calc-option">
+                        <input type="checkbox" name="service-type" value="250" data-name="Water Heater Flush">
+                        <span>Water Heater Maintenance & Flush <em>(~$250)</em></span>
+                    </label>
+                    <label class="calc-option">
+                        <input type="checkbox" name="service-type" value="150" data-name="Emergency Dispatch">
+                        <span>After-Hours Emergency Dispatch Fee <em>(~$150)</em></span>
+                    </label>
+                </div>
+                <div class="calc-total">
+                    <h3>Estimated Total:</h3>
+                    <div class="price-display" id="calc-result">$0</div>
+                    <p class="calc-note">*Estimates are approximate. Final pricing confirmed on-site before work begins.</p>
+                    <a href="#contact" class="btn btn-primary" id="apply-calc-btn">Book With This Estimate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Professional Services</h2>
+                <p>Licensed, insured, and equipped to handle any plumbing challenge.</p>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- Dynamically populated from JS or config -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Water Heater Replacement Planner -->
+    <section id="planner" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Water Heater Replacement Planner</h2>
+                <p>Answer two quick questions to find the ideal water heater setup for your household.</p>
+            </div>
+            <div class="planner-card">
+                <div class="form-group">
+                    <label for="household-size">How many people live in your home?</label>
+                    <select id="household-size" class="form-control">
+                        <option value="1-2">1 - 2 People (Approx. 40 Gallon Tank or Small Tankless)</option>
+                        <option value="3-4">3 - 4 People (Approx. 50 Gallon Tank or Standard Tankless)</option>
+                        <option value="5+">5+ People (75+ Gallon Tank or Heavy-Duty Tankless)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="heater-pref">Preferred System Type:</label>
+                    <select id="heater-pref" class="form-control">
+                        <option value="tankless">Tankless (Endless hot water, highly energy efficient)</option>
+                        <option value="traditional">Traditional Tank (Reliable, lower upfront installation cost)</option>
+                    </select>
+                </div>
+                <button type="button" id="calc-planner" class="btn btn-primary">Get Recommendation</button>
+                <div id="planner-result" class="planner-result hidden">
+                    <h4>Recommended Solution:</h4>
+                    <p id="planner-output-text"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews / Trust Section -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Austin Homeowners</h2>
+                <p>See why our neighbors rate us 4.8 out of 5 stars.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Joe's team arrived within 30 minutes of our main pipe bursting late at night. Absolute lifesavers! Highly professional and fair pricing."</p>
+                    <h4>- Sarah M., South Austin</h4>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Had a tankless water heater installed seamlessly. Cleaned up afterwards and explained the maintenance clearly. Will hire again."</p>
+                    <h4>- David K., Zilker</h4>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Fast drain cleaning service when nobody else would answer on a Sunday. Austin's finest plumbers!"</p>
+                    <h4>- Elena R., Travis Heights</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking / Quote Form Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Schedule Service or Request a Quote</h2>
+                <p>Fill out the form below and our dispatcher will contact you immediately.</p>
+            </div>
+            <div class="form-container">
+                <form id="lead-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="client-name">Full Name *</label>
+                            <input type="text" id="client-name" class="form-control" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="client-phone">Phone Number *</label>
+                            <input type="tel" id="client-phone" class="form-control" required placeholder="(512) 555-0199">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="client-service">Select Service Needed</label>
+                            <select id="client-service" class="form-control">
+                                <option value="Emergency Repair">24/7 Emergency Repairs</option>
+                                <option value="Water Heater">Water Heater Installation</option>
+                                <option value="Drain Cleaning">Drain Cleaning</option>
+                                <option value="General Plumbing">General Plumbing Inspection</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="client-address">Service Address / Neighborhood</label>
+                            <input type="text" id="client-address" class="form-control" placeholder="e.g. 78704">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="client-notes">Describe the Issue</label>
+                        <textarea id="client-notes" class="form-control" rows="4" placeholder="Tell us about the leak, clog, or installation requirement..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Submit Service Request</button>
+                    <div id="form-success" class="form-success hidden">
+                        🎉 Thank you! Your request has been received. Our team will call you shortly.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h3 id="footer-biz-name">Joe's Rapid Plumbing</h3>
+                <p id="footer-address">1420 South Congress Ave, Austin, TX 78704</p>
+                <p id="footer-phone">Phone: +1 512-555-0192</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#calculator">Quote Calculator</a></li>
+                    <li><a href="#planner">Water Heater Planner</a></li>
+                    <li><a href="#contact">Book Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Business Hours</h4>
+                <p>Monday - Sunday: Open 24 Hours</p>
+                <p>Emergency Dispatch Available 365 Days</p>
+                <p class="admin-link-wrapper"><a href="admin.html" class="admin-link">🔒 Admin Panel</a></p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; <span id="current-year">2025</span> Joe's Rapid Plumbing. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

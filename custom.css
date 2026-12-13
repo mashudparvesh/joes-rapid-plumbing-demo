@@ -1,0 +1,1 @@
+:root { --primary: #004080; --accent: #FF6600; --dark: #1A1A1A; --light: #F4F6F9; } * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; } body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
