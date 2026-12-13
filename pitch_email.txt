@@ -1,0 +1,20 @@
+Subject: Quick question for Joe's Rapid Plumbing (+ free live demo)
+
+Hi Joe,
+
+I was looking for a reliable plumber near South Congress and noticed Joe's Rapid Plumbing has an amazing local reputation with a 4.8-star rating. However, I noticed you don't have a website yet, which means local homeowners searching on their phones might be missing out on your services.
+
+Since I love supporting great local Austin businesses, I went ahead and built a custom live demo website specifically for you: https://mashudparvesh.github.io/joes-rapid-plumbing-demo/
+
+I customized it with exact niche features for your business, including:
+- A 24/7 Emergency Call Bar for urgent middle-of-the-night leaks
+- An Instant Service Quote Calculator to drive more leads
+- A Water Heater Replacement Planner
+
+I even set up a fully functional Admin Dashboard where you can edit text, update services, and see incoming customer bookings in real-time. You can test it out here: https://mashudparvesh.github.io/joes-rapid-plumbing-demo/admin.html (Password: demo1234)
+
+Would you be open to a quick 5-minute walkthrough, or should we talk about getting this live on your own domain?
+
+Best,
+
+Mashud Parvesh
