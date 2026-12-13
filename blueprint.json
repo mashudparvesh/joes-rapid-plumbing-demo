@@ -1,31 +1,32 @@
 {
   "industry": "Plumber",
   "tagline": "Fast, reliable plumbing and emergency repairs in Austin.",
-  "primary_color": "#004080",
-  "accent_color": "#FF6600",
+  "primary_color": "#0F4C81",
+  "accent_color": "#FF6B35",
   "niche_features": [
     "24/7 Emergency Call Bar",
     "Instant Service Quote Calculator",
-    "Online Booking & Dispatch Tracker"
+    "Online Booking & Dispatch Tracker",
+    "Emergency Leak Guide & FAQs"
   ],
   "services": [
     {
-      "title": "24/7 Emergency Plumbing Repair",
+      "title": "24/7 Emergency Plumbing",
       "price": "Call for Rate",
       "category": "Emergency",
-      "description": "Immediate dispatch for burst pipes, major leaks, and overflowing toilets any time of day."
+      "description": "Rapid response dispatch for burst pipes, major leaks, and overflowing toilets."
     },
     {
       "title": "Water Heater Installation",
       "price": "Free Estimate",
-      "category": "Installations",
-      "description": "Expert installation and replacement of traditional and tankless water heating systems."
+      "category": "Installation",
+      "description": "Expert installation and replacement of standard tank and tankless water heaters."
     },
     {
-      "title": "Drain Cleaning & Unclogging",
-      "price": "$99+",
+      "title": "Drain Cleaning & Hydro Jetting",
+      "price": "$149+",
       "category": "Maintenance",
-      "description": "Professional clearing of stubborn kitchen, bathroom, and main sewer line clogs."
+      "description": "Advanced clearing of tough clogs and grease buildup in your main sewer lines."
     }
   ]
 }

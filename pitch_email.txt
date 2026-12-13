@@ -1,19 +1,23 @@
-Subject: Quick question for Joe's Rapid Plumbing (+ free live demo)
+Subject: Quick question about Joe's Rapid Plumbing's online presence
 
 Hi Joe,
 
-I was looking for a reliable plumber near South Congress and noticed Joe's Rapid Plumbing has an amazing local reputation with a 4.8-star rating. However, I noticed you don't have a website yet, which means local homeowners searching on their phones might be missing out on your services.
+I was looking up plumbers around South Congress and noticed Joe's Rapid Plumbing has an incredible local reputation with 4.8 stars—well deserved!
 
-Since I love supporting great local Austin businesses, I went ahead and built a custom live demo website specifically for you: https://mashudparvesh.github.io/joes-rapid-plumbing-demo/
+However, I noticed you don't have a website yet, which means you might be missing out on customers searching for emergency repairs online.
 
-I customized it with exact niche features for your business, including:
-- A 24/7 Emergency Call Bar for urgent middle-of-the-night leaks
-- An Instant Service Quote Calculator to drive more leads
-- A Water Heater Replacement Planner
+To show you what's possible, I actually went ahead and built a custom, fully functional live demo website specifically for your business here:
+https://mashudparvesh.github.io/joes-rapid-plumbing-demo/
 
-I even set up a fully functional Admin Dashboard where you can edit text, update services, and see incoming customer bookings in real-time. You can test it out here: https://mashudparvesh.github.io/joes-rapid-plumbing-demo/admin.html (Password: demo1234)
+I packed it with some niche features tailored for a plumbing business:
+- A 24/7 Emergency Call Bar for instant mobile dialing
+- An Instant Service Quote Calculator
+- Seamless Online Booking & Dispatch Tracker
 
-Would you be open to a quick 5-minute walkthrough, or should we talk about getting this live on your own domain?
+You can even test-drive the built-in Admin Dashboard here (password: demo1234) to see how easily you can edit text, update services, and manage incoming customer bookings:
+https://mashudparvesh.github.io/joes-rapid-plumbing-demo/admin.html
+
+No pressure at all, but would you be open to a quick 5-minute walkthrough, or should we talk about getting this live on your own domain?
 
 Best,
 
