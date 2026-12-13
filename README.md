@@ -1,4 +1,4 @@
 # Joe's Rapid Plumbing — Interactive Demo
 
 - Category: Plumber
-- Features: 24/7 Emergency Call Bar, Instant Service Quote Calculator, Online Booking & Dispatch Tracker, Emergency Leak Guide & FAQs
+- Features: 24/7 Emergency Dispatch Hotline Banner, Instant Plumbing Service Cost Estimator, Online Booking Calendar for Repairs

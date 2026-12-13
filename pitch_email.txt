@@ -1,24 +1,22 @@
-Subject: Quick question about Joe's Rapid Plumbing's online presence
+Subject: Quick question about Joe's Rapid Plumbing
 
 Hi Joe,
 
-I was looking up plumbers around South Congress and noticed Joe's Rapid Plumbing has an incredible local reputation with 4.8 stars—well deserved!
+I was looking for a reliable plumber near South Congress and noticed your 4.8-star local reputation is fantastic—congratulations on that! However, I realized you don't have a website yet, which means you're likely missing out on local homeowners searching for plumbers online.
 
-However, I noticed you don't have a website yet, which means you might be missing out on customers searching for emergency repairs online.
-
-To show you what's possible, I actually went ahead and built a custom, fully functional live demo website specifically for your business here:
+To show you what's possible, I actually built a custom live demo website specifically for Joe's Rapid Plumbing:
 https://mashudparvesh.github.io/joes-rapid-plumbing-demo/
 
-I packed it with some niche features tailored for a plumbing business:
-- A 24/7 Emergency Call Bar for instant mobile dialing
-- An Instant Service Quote Calculator
-- Seamless Online Booking & Dispatch Tracker
+I built some niche-specific features right into your demo, including:
+• 24/7 Emergency Call Bar
+• Instant Service Quote Calculator
+• Online Booking & Dispatch Tracker
+• Emergency Leak Guide & FAQs
 
-You can even test-drive the built-in Admin Dashboard here (password: demo1234) to see how easily you can edit text, update services, and manage incoming customer bookings:
+You can even test-drive the built-in Admin Dashboard here (password: demo1234) to see how easy it is to edit text, services, and view incoming customer bookings:
 https://mashudparvesh.github.io/joes-rapid-plumbing-demo/admin.html
 
-No pressure at all, but would you be open to a quick 5-minute walkthrough, or should we talk about getting this live on your own domain?
+Would you be open to a quick 5-minute walkthrough, or are you ready to launch this on your own domain?
 
 Best,
-
 Mashud Parvesh

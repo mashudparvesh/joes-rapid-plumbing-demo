@@ -9,125 +9,119 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="app.js" defer></script>
 </head>
 <body class="admin-body">
+
     <!-- Login Gate -->
-    <div id="loginGate" class="login-gate">
+    <div id="login-gate" class="login-gate">
         <div class="login-card">
-            <h2><i class="fa-solid fa-shield-halved text-accent"></i> Admin Login</h2>
-            <p class="demo-hint">Demo Password: <strong>demo1234</strong></p>
-            <form id="loginForm">
+            <h2><i class="fa-solid fa-lock"></i> Admin Portal</h2>
+            <p class="note mb-3">Demo Password: <strong>demo1234</strong></p>
+            <form id="login-form">
                 <div class="form-group">
-                    <label for="adminPassword">Password</label>
-                    <input type="password" id="adminPassword" class="form-control" placeholder="Enter demo1234" required>
+                    <label>Password</label>
+                    <input type="password" id="admin-password" required placeholder="Enter password">
                 </div>
-                <button type="submit" class="btn btn-primary btn-block">Access Dashboard</button>
-                <div id="loginError" class="form-error" style="display:none; color: #FF6B35; margin-top: 10px;">Incorrect password. Try demo1234</div>
+                <div id="login-error" class="alert-error hidden mt-2">Incorrect password. Try demo1234</div>
+                <button type="submit" class="btn btn-primary btn-full mt-3">Access Dashboard</button>
             </form>
-            <div style="margin-top: 20px; text-align: center;">
-                <a href="index.html" class="back-site"><i class="fa-solid fa-arrow-left"></i> Back to Live Site</a>
-            </div>
+            <p class="mt-3 text-center"><a href="index.html" class="text-muted">&larr; Back to Live Site</a></p>
         </div>
     </div>
 
     <!-- Admin Dashboard Main -->
-    <div id="adminDashboard" class="admin-dashboard" style="display:none;">
+    <div id="admin-dashboard" class="admin-dashboard hidden">
         <header class="admin-header">
             <div class="container admin-header-flex">
-                <h2><i class="fa-solid fa-gauge-high"></i> Admin Control Center</h2>
+                <h2><i class="fa-solid fa-gauge"></i> Joe's Rapid Plumbing Dashboard</h2>
                 <div class="admin-actions">
-                    <a href="index.html" target="_blank" class="btn btn-outline"><i class="fa-solid fa-external-link"></i> View Live Site</a>
-                    <button id="logoutBtn" class="btn btn-accent"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+                    <a href="index.html" target="_blank" class="btn btn-outline"><i class="fa-solid fa-globe"></i> View Live Site</a>
+                    <button id="logout-btn" class="btn btn-accent"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
                 </div>
             </div>
         </header>
 
         <main class="container admin-main">
-            <!-- Tabs -->
+            <!-- Tabs Navigation -->
             <div class="admin-tabs">
-                <button class="tab-btn active" data-tab="contentTab"><i class="fa-solid fa-pen-to-square"></i> Site Content & Services</button>
-                <button class="tab-btn" data-tab="leadsTab"><i class="fa-solid fa-address-book"></i> Customer Leads & Bookings</button>
+                <button class="tab-btn active" data-tab="leads-tab"><i class="fa-solid fa-address-book"></i> Customer Leads & Bookings (<span id="lead-count">0</span>)</button>
+                <button class="tab-btn" data-tab="content-tab"><i class="fa-solid fa-pen-to-square"></i> Site Content Editor</button>
             </div>
 
-            <!-- Content Editor Tab -->
-            <div id="contentTab" class="tab-content active">
-                <div class="admin-card">
-                    <h3>Edit Business Details & Services</h3>
-                    <p>Customize your live site information instantly. Changes reflect immediately upon saving.</p>
-                    <form id="configForm">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="cfgName">Business Name</label>
-                                <input type="text" id="cfgName" class="form-control" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="cfgPhone">Phone Number</label>
-                                <input type="text" id="cfgPhone" class="form-control" required>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="cfgEmail">Email Address</label>
-                                <input type="email" id="cfgEmail" class="form-control" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="cfgRating">Rating</label>
-                                <input type="text" id="cfgRating" class="form-control" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="cfgAddress">Business Address</label>
-                            <input type="text" id="cfgAddress" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="cfgTagline">Tagline</label>
-                            <input type="text" id="cfgTagline" class="form-control" required>
-                        </div>
-
-                        <h4 style="margin-top: 30px; margin-bottom: 15px;">Services Editor (JSON / Structured)</h4>
-                        <div class="form-group">
-                            <label for="cfgServices">Services (JSON format)</label>
-                            <textarea id="cfgServices" rows="10" class="form-control font-mono"></textarea>
-                        </div>
-
-                        <div class="admin-form-actions">
-                            <button type="submit" class="btn btn-primary">Save Changes</button>
-                            <button type="button" id="resetConfigBtn" class="btn btn-outline">Reset to Default</button>
-                            <span id="saveSuccess" class="save-success" style="display:none;"><i class="fa-solid fa-check"></i> Saved successfully!</span>
-                        </div>
-                    </form>
-                </div>
-            </div>
-
-            <!-- Leads Tab -->
-            <div id="leadsTab" class="tab-content">
-                <div class="admin-card">
-                    <div class="leads-header">
+            <!-- Leads Tab Content -->
+            <div id="leads-tab" class="tab-content active">
+                <div class="card">
+                    <div class="card-header-flex">
+                        <h3>Submitted Leads & Booking Requests</h3>
                         <div>
-                            <h3>Customer Leads & Bookings</h3>
-                            <p>Real-time quote requests and emergency bookings submitted from your website.</p>
-                        </div>
-                        <div class="leads-actions">
-                            <button id="clearLeadsBtn" class="btn btn-outline btn-sm"><i class="fa-solid fa-trash"></i> Clear All Leads</button>
+                            <button id="export-leads" class="btn btn-sm btn-outline"><i class="fa-solid fa-download"></i> Export JSON</button>
+                            <button id="clear-leads" class="btn btn-sm btn-accent"><i class="fa-solid fa-trash"></i> Clear All Leads</button>
                         </div>
                     </div>
                     <div class="table-responsive">
-                        <table class="leads-table">
+                        <table class="admin-table">
                             <thead>
                                 <tr>
                                     <th>Date</th>
                                     <th>Name</th>
-                                    <th>Phone</th>
-                                    <th>Service</th>
-                                    <th>Notes / Address</th>
+                                    <th>Phone / Email</th>
+                                    <th>Service / Issue</th>
+                                    <th>Details</th>
                                 </tr>
                             </thead>
-                            <tbody id="leadsTableBody">
+                            <tbody id="leads-table-body">
                                 <!-- Populated by JS -->
                             </tbody>
                         </table>
                     </div>
+                </div>
+            </div>
+
+            <!-- Content Editor Tab Content -->
+            <div id="content-tab" class="tab-content">
+                <div class="card">
+                    <h3>Edit Business Details & Services</h3>
+                    <form id="content-form" class="mt-3">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Business Name</label>
+                                <input type="text" id="edit-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="text" id="edit-phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Email</label>
+                                <input type="email" id="edit-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Address</label>
+                                <input type="text" id="edit-address" required>
+                            </div>
+                        </div>
+                        <div class="form-group mt-3">
+                            <label>Tagline</label>
+                            <input type="text" id="edit-tagline" required>
+                        </div>
+                        <div class="form-group mt-3">
+                            <label>Notes / Emergency Info</label>
+                            <textarea id="edit-notes" rows="2"></textarea>
+                        </div>
+
+                        <h4 class="mt-4 mb-2">Services List</h4>
+                        <div id="services-editor-container">
+                            <!-- Dynamically populated service inputs -->
+                        </div>
+
+                        <div class="mt-4 flex-gap">
+                            <button type="submit" class="btn btn-primary">Save Changes</button>
+                            <button type="button" id="reset-config" class="btn btn-outline">Reset to Default</button>
+                        </div>
+                        <div id="save-alert" class="alert-success hidden mt-3">
+                            <i class="fa-solid fa-check-circle"></i> Changes saved successfully! Refresh live site to see updates.
+                        </div>
+                    </form>
                 </div>
             </div>
         </main>
